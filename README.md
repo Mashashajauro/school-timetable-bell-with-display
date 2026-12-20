@@ -1,9 +1,7 @@
 # DESIGN AND CONSTRUCTION OF SCHOOL TIMETABLE BELL WITH DISPLAY
 
 **Project Authors:**  
-Habila Solomon Jauro  
-Abdulrahman Aliyu
-
+Habila Solomon Jauro 
 **Institution:** Abubakar Tafawa Balewa University, Bauchi, Nigeria
 
 **Department:** Electrical and Electronics Engineering
