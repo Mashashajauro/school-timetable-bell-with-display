@@ -12,217 +12,223 @@
 
 <style>
 :root {
-  --navy: #12345a;
-  --blue: #1769aa;
-  --ink: #1f2937;
-  --muted: #64748b;
-  --paper: #f3f6fa;
-  --line: #dbe3ec;
+  --navy:#12345a;
+  --blue:#1769aa;
+  --ink:#1f2937;
+  --muted:#64748b;
+  --paper:#f3f6fa;
+  --line:#dbe3ec;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing:border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior:smooth;
+}
 
 body {
-  margin: 0;
-  font: 16px/1.65 Arial, sans-serif;
-  color: var(--ink);
-  background: var(--paper);
+  margin:0;
+  font:16px/1.65 Arial,Helvetica,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
 }
 
 header {
-  color: white;
-  background: linear-gradient(135deg, #102b4c, #1769aa);
-  padding: 58px 18px 42px;
-  text-align: center;
+  color:white;
+  background:linear-gradient(135deg,#102b4c,#1769aa);
+  padding:58px 18px 42px;
+  text-align:center;
 }
 
 header h1 {
-  max-width: 900px;
-  margin: auto auto 12px;
-  font-size: clamp(2rem, 5vw, 3.2rem);
-  line-height: 1.15;
+  max-width:900px;
+  margin:0 auto 12px;
+  font-size:clamp(2rem,5vw,3.2rem);
+  line-height:1.15;
 }
 
 header p {
-  margin: 8px auto;
-  max-width: 760px;
+  margin:8px auto;
+  max-width:760px;
 }
 
 .meta {
-  opacity: .92;
-  font-size: .95rem;
+  opacity:.92;
+  font-size:.95rem;
 }
 
 nav {
-  position: sticky;
-  top: 0;
-  z-index: 5;
-  background: white;
-  border-bottom: 1px solid var(--line);
-  padding: 10px;
-  text-align: center;
+  position:sticky;
+  top:0;
+  z-index:5;
+  background:white;
+  border-bottom:1px solid var(--line);
+  padding:10px 14px;
+  text-align:center;
 }
 
 nav a {
-  display: inline-block;
-  margin: 4px 8px;
-  color: var(--navy);
-  font-weight: bold;
-  text-decoration: none;
-  font-size: .9rem;
+  display:inline-block;
+  margin:4px 9px;
+  color:var(--navy);
+  font-weight:bold;
+  text-decoration:none;
+  font-size:.92rem;
 }
 
 nav a:hover {
-  color: var(--blue);
-  text-decoration: underline;
+  color:var(--blue);
+  text-decoration:underline;
 }
 
 main {
-  width: min(1050px, calc(100% - 28px));
-  margin: 26px auto;
+  width:min(1050px,calc(100% - 28px));
+  margin:26px auto;
 }
 
 section {
-  background: white;
-  padding: clamp(20px, 4vw, 32px);
-  margin: 18px 0;
-  border: 1px solid #edf1f5;
-  border-radius: 14px;
-  box-shadow: 0 3px 14px rgba(15,35,60,.045);
+  background:white;
+  padding:clamp(20px,4vw,32px);
+  margin:18px 0;
+  border:1px solid #edf1f5;
+  border-radius:14px;
+  box-shadow:0 3px 14px rgba(15,35,60,.045);
 }
 
-h2, h3 { color: var(--navy); }
+h2,h3 {
+  color:var(--navy);
+}
 
 h2 {
-  margin: 0 0 14px;
-  line-height: 1.25;
+  margin:0 0 14px;
+  line-height:1.25;
 }
 
-ul { padding-left: 24px; }
+ul {
+  padding-left:24px;
+}
 
 .authors {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 12px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:12px;
 }
 
 .author {
-  background: #f5f8fc;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 14px;
+  background:#f5f8fc;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:14px;
 }
 
 .links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
 }
 
 .links a {
-  padding: 10px 14px;
-  border: 1px solid #b9c9da;
-  border-radius: 8px;
-  color: var(--blue);
-  text-decoration: none;
-  font-weight: bold;
-  overflow-wrap: anywhere;
+  display:inline-block;
+  padding:10px 14px;
+  border:1px solid #b9c9da;
+  border-radius:8px;
+  color:var(--blue);
+  text-decoration:none;
+  font-weight:bold;
+  overflow-wrap:anywhere;
 }
 
-.links a:hover { background: #eef6ff; }
+.links a:hover {
+  background:#eef6ff;
+}
 
 .note {
-  padding: 13px 15px;
-  background: #fff8e8;
-  border-left: 4px solid #d69e2e;
-  border-radius: 5px;
+  padding:13px 15px;
+  background:#fff8e8;
+  border-left:4px solid #d69e2e;
+  border-radius:5px;
 }
 
 .results {
-  width: 100%;
-  border-collapse: collapse;
+  width:100%;
+  border-collapse:collapse;
 }
 
-.results th, .results td {
-  border: 1px solid var(--line);
-  padding: 10px;
-  text-align: left;
+.results th,.results td {
+  border:1px solid var(--line);
+  padding:10px;
+  text-align:left;
 }
 
 .results th {
-  background: #eef4fa;
-  color: var(--navy);
+  background:#eef4fa;
+  color:var(--navy);
 }
 
-.gallery-intro { color: var(--muted); }
+.gallery-intro {
+  color:var(--muted);
+}
 
 .gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 16px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:16px;
 }
 
 .figure-card {
-  margin: 0;
-  padding: 10px;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  background: white;
-  min-width: 0;
+  margin:0;
+  padding:10px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:white;
+  min-width:0;
 }
 
-.figure-card a { display: block; }
+.figure-card a {
+  display:block;
+}
 
 .figure-card img {
-  display: block;
-  width: 100%;
-  height: 210px;
-  object-fit: contain;
-  background: #f7f9fc;
-  border-radius: 6px;
+  display:block;
+  width:100%;
+  height:210px;
+  object-fit:contain;
+  background:#f7f9fc;
+  border-radius:6px;
 }
 
 figcaption {
-  padding: 8px 2px 2px;
-  font-size: .9rem;
-  color: #475569;
+  padding:8px 2px 2px;
+  font-size:.9rem;
+  color:#475569;
 }
-
-.missing {
-  border: 1px dashed #c2410c;
-  background: #fff7ed;
-}
-
-.missing-note {
-  display: none;
-  color: #9a3412;
-  font-size: .85rem;
-}
-
-.missing .missing-note { display: block; }
 
 footer {
-  text-align: center;
-  padding: 26px 16px;
-  color: white;
-  background: var(--navy);
+  text-align:center;
+  padding:26px 16px;
+  color:white;
+  background:var(--navy);
 }
 
-footer a { color: white; }
+footer a {
+  color:white;
+}
 
 @media(max-width:520px) {
   nav a {
-    margin: 3px 5px;
-    font-size: .8rem;
+    margin:3px 6px;
+    font-size:.82rem;
   }
 
-  .figure-card img { height: 180px; }
+  .figure-card img {
+    height:180px;
+  }
 
-  .results th, .results td {
-    padding: 7px;
-    font-size: .9rem;
+  .results th,.results td {
+    padding:7px;
+    font-size:.9rem;
   }
 }
 </style>
@@ -231,237 +237,266 @@ footer a { color: white; }
 <body>
 
 <header id="top">
-  <h1>Design and Construction of School Timetable Bell with Display</h1>
-  <p>Arduino, Real-Time Clock (RTC), LCD Display and Wireless Communication</p>
-  <p class="meta">Electrical and Electronics Engineering · October 2025</p>
+<h1>Design and Construction of School Timetable Bell with Display</h1>
+
+<p>Arduino, Real-Time Clock (RTC), LCD Display and Wireless Communication</p>
+
+<p class="meta">
+Electrical and Electronics Engineering · October 2025
+</p>
 </header>
 
 <nav>
-  <a href="#overview">Overview</a>
-  <a href="#objectives">Objectives</a>
-  <a href="#hardware">Hardware</a>
-  <a href="#operation">Operation</a>
-  <a href="#figures">Project Images</a>
-  <a href="#results">Testing</a>
-  <a href="#downloads">Downloads</a>
-  <a href="#authors">Authors</a>
+<a href="#overview">Overview</a>
+<a href="#objectives">Objectives</a>
+<a href="#hardware">Hardware</a>
+<a href="#operation">Operation</a>
+<a href="#figures">Project Images</a>
+<a href="#results">Testing</a>
+<a href="#downloads">Downloads</a>
+<a href="#authors">Authors</a>
 </nav>
 
 <main>
 
 <section id="overview">
-  <h2>Project Overview</h2>
+<h2>Project Overview</h2>
 
-  <p>
-    This project presents the design and construction of a prototype
-    school timetable bell with display, intended to ring a school bell
-    according to a predefined timetable.
-  </p>
+<p>
+This project presents the design and construction of a prototype
+school timetable bell with display, intended to ring a school bell
+according to a predefined timetable.
+</p>
 
-  <p>
-    The documented system integrates a microcontroller, a DS3231
-    real-time clock (RTC), a wireless transceiver and a liquid-crystal
-    display (LCD). The transmitter checks the programmed timetable
-    against the current time, displays time and period information,
-    and sends a wireless signal to the receiver to activate the bell.
-  </p>
+<p>
+The documented system integrates a microcontroller, a DS3231
+real-time clock (RTC), a wireless transceiver and a liquid-crystal
+display (LCD). The transmitter checks the programmed timetable
+against the current time, displays time and period information,
+and sends a wireless signal to the receiver to activate the bell output.
+</p>
 
-  <p class="note">
-    <strong>Project status:</strong> This website documents the prototype
-    and the results reported in the project report. It does not claim
-    that the prototype achieved fully reliable automatic operation.
-  </p>
+<p class="note">
+<strong>Project status:</strong> This website documents the prototype
+and the results reported in the project report. It does not claim
+that the prototype achieved fully reliable automatic operation.
+</p>
 </section>
 
 <section id="objectives">
-  <h2>Project Aim and Objectives</h2>
+<h2>Project Aim and Objectives</h2>
 
-  <p>
-    The main aim is to design and construct a school timetable bell
-    with display using a microcontroller.
-  </p>
+<p>
+The main aim is to design and construct a school timetable bell
+with display using a microcontroller.
+</p>
 
-  <ul>
-    <li>Design the system prototype.</li>
-    <li>Develop a school timetable with scheduled periods.</li>
-    <li>Trigger the school bell at the programmed times.</li>
-    <li>Display the current time and period information.</li>
-    <li>Use wireless communication between transmitter and receiver.</li>
-  </ul>
+<ul>
+<li>Design the system prototype.</li>
+<li>Develop a school timetable with scheduled periods.</li>
+<li>Trigger the school bell at the programmed times.</li>
+<li>Display the current time and period information.</li>
+<li>Use wireless communication between transmitter and receiver.</li>
+</ul>
 </section>
 
 <section id="hardware">
-  <h2>Hardware Components</h2>
+<h2>Hardware Components</h2>
 
-  <ul>
-    <li>ATmega328 microcontroller and Arduino controller boards</li>
-    <li>nRF wireless transceiver modules</li>
-    <li>DS3231 real-time clock module</li>
-    <li>Liquid Crystal Display (LCD)</li>
-    <li>Relay and electric bell</li>
-    <li>Power supply circuit and connecting components</li>
-  </ul>
+<ul>
+<li>ATmega328 microcontroller and Arduino controller boards</li>
+<li>nRF wireless transceiver modules</li>
+<li>DS3231 real-time clock module</li>
+<li>Liquid Crystal Display (LCD)</li>
+<li>Relay and electric bell</li>
+<li>Power supply circuit and connecting components</li>
+</ul>
 </section>
 
 <section id="operation">
-  <h2>System Operation</h2>
+<h2>System Operation</h2>
 
-  <h3>Transmitter Section</h3>
-  <p>
-    The transmitter uses a microcontroller, RTC, LCD and wireless
-    transmission module. It checks the current time against the
-    programmed schedule, displays relevant information and sends
-    a signal to the receiver when a scheduled event is detected.
-  </p>
+<h3>Transmitter Section</h3>
 
-  <h3>Receiver Section</h3>
-  <p>
-    The receiver uses a microcontroller and wireless receiver module.
-    It receives the transmitted signal and activates the bell output circuit.
-  </p>
+<p>
+The transmitter uses a microcontroller, RTC, LCD and wireless
+transmission module. It checks the current time against the
+programmed schedule, displays relevant information and sends
+a signal to the receiver when a scheduled event is detected.
+</p>
+
+<h3>Receiver Section</h3>
+
+<p>
+The receiver uses a microcontroller and wireless receiver module.
+It receives the transmitted signal and activates the bell output circuit.
+</p>
 </section>
 
 <section id="figures">
-  <h2>Original Project Figures and Diagrams</h2>
+<h2>Original Project Figures and Diagrams</h2>
 
-  <p class="gallery-intro">
-    The following gallery contains original project photographs,
-    diagrams and illustrations. Select an image to view it at full size.
-  </p>
+<p class="gallery-intro">
+This gallery contains original project photographs, diagrams
+and illustrations. Select an image to view it at full size.
+</p>
 
-  <div class="gallery" id="projectGallery"></div>
+<div class="gallery" id="projectGallery"></div>
+
 </section>
 
 <section id="results">
-  <h2>Testing Results and Limitations</h2>
+<h2>Testing Results and Limitations</h2>
 
-  <p>The following values are reported in the project documentation:</p>
+<p>
+The following values are reported in the project documentation:
+</p>
 
-  <table class="results">
-    <thead>
-      <tr>
-        <th>Test</th>
-        <th>Recorded Result</th>
-      </tr>
-    </thead>
+<table class="results">
 
-    <tbody>
-      <tr>
-        <td>DC voltage without load</td>
-        <td>5.08 V</td>
-      </tr>
+<thead>
+<tr>
+<th>Test</th>
+<th>Recorded Result</th>
+</tr>
+</thead>
 
-      <tr>
-        <td>DC voltage under load</td>
-        <td>5.02 V</td>
-      </tr>
+<tbody>
+<tr>
+<td>DC voltage without load</td>
+<td>5.08 V</td>
+</tr>
 
-      <tr>
-        <td>Wireless communication distance</td>
-        <td>21 metres</td>
-      </tr>
+<tr>
+<td>DC voltage under load</td>
+<td>5.02 V</td>
+</tr>
 
-      <tr>
-        <td>RTC time difference</td>
-        <td>Approximately 2 minutes</td>
-      </tr>
-    </tbody>
-  </table>
+<tr>
+<td>Wireless communication distance</td>
+<td>21 metres</td>
+</tr>
 
-  <p>
-    The measured wireless distance was below the designed 100-metre
-    range. The project report also discusses RTC time difference
-    and implementation limitations.
-  </p>
+<tr>
+<td>RTC time difference</td>
+<td>Approximately 2 minutes</td>
+</tr>
+</tbody>
+
+</table>
+
+<p>
+The measured wireless distance was below the designed 100-metre
+range. The project report also discusses RTC time difference
+and implementation limitations.
+</p>
 </section>
 
 <section id="downloads">
-  <h2>Project Report and Source Code</h2>
+<h2>Project Report and Source Code</h2>
 
-  <p>
-    The following files are available in the project repository.
-  </p>
+<p>
+Use the links below to access the project report and source code.
+These files must be uploaded to the root of the GitHub repository
+using the exact filenames shown.
+</p>
 
-  <div class="links">
-    <a href="SOLO_120642.docx" download>
-      Original Word Project Report
-    </a>
+<div class="links">
 
-    <a href="School_Timetable_Bell_Transmitter_Code.pdf">
-      Transmitter Code PDF
-    </a>
+<a href="SOLO_120642.docx" download>
+Original Word Project Report
+</a>
 
-    <a href="School_Timetable_Bell_Receiver_Code.pdf">
-      Receiver Code PDF
-    </a>
-  </div>
+<a href="School_Timetable_Bell_Transmitter_Code.pdf">
+Transmitter Code PDF
+</a>
 
-  <p class="note">
-    Download links work when the corresponding files are uploaded
-    to the root of this GitHub repository with the exact filenames.
-  </p>
+<a href="School_Timetable_Bell_Receiver_Code.pdf">
+Receiver Code PDF
+</a>
+
+</div>
+
+<p class="note">
+The links work when the corresponding files exist in the repository
+with these exact names.
+</p>
 </section>
 
 <section id="authors">
-  <h2>Project Authors and Institution</h2>
+<h2>Project Authors and Institution</h2>
 
-  <div class="authors">
-    <div class="author">
-      <strong>Habila Solomon Jauro</strong>
-    </div>
+<div class="authors">
 
-    <div class="author">
-      <strong>Abdulrahman Aliyu</strong>
-    </div>
-  </div>
+<div class="author">
+<strong>Habila Solomon Jauro</strong>
+</div>
 
-  <p>
-    Department of Electrical and Electronics Engineering<br>
-    Abubakar Tafawa Balewa University, Bauchi, Nigeria<br>
-    Project completed: October 2025
-  </p>
+<div class="author">
+<strong>Abdulrahman Aliyu</strong>
+</div>
+
+</div>
+
+<p>
+Department of Electrical and Electronics Engineering<br>
+Abubakar Tafawa Balewa University, Bauchi, Nigeria<br>
+Project completed: October 2025
+</p>
 </section>
 
 </main>
 
 <footer>
-  <p>School Timetable Bell with Display · Engineering Project · 2025</p>
-  <p>Project Author: Habila Solomon Jauro</p>
-  <a href="#top">Back to top ↑</a>
+
+<p>
+School Timetable Bell with Display · Engineering Project · 2025
+</p>
+
+<p>
+Project Author: Habila Solomon Jauro
+</p>
+
+<a href="#top">Back to top ↑</a>
+
 </footer>
 
 <script>
+
+// Image filenames from the original project list.
+// The gallery skips images that cannot be found.
+
 const imageFiles = [
-  "image1.jpeg",
-  "image2.jpeg",
-  "image3.jpeg",
-  "image4.jpeg",
-  "image5.jpeg",
-  "image6.jpeg",
-  "image7.jpeg",
-  "image8.png",
-  "image9.png",
-  "image10.png",
-  "image11.png",
-  "image12.png",
-  "image13.png",
-  "image14.png",
-  "image15.png",
-  "image16.png",
-  "image17.png",
-  "image18.png",
-  "image19.png",
-  "image20.GIF",
-  "image21.png",
-  "image22.png",
-  "image23.png",
+"image1.jpeg",
+"image2.jpeg",
+"image3.jpeg",
+"image4.jpeg",
+"image5.jpeg",
+"image6.jpeg",
+"image7.jpeg",
+"image8.png",
+"image9.png",
+"image10.png",
+"image11.png",
+"image12.png",
+"image13.png",
+"image14.png",
+"image15.png",
+"image16.png",
+"image17.png",
+"image18.png",
+"image19.png",
+"image20.GIF",
+"image21.png",
+"image22.png",
+"image23.png"
 ];
 
 const gallery = document.getElementById("projectGallery");
 
 imageFiles.forEach((file, index) => {
 
-  const path = "project-images/" + file;
+  const path = "project-images/" + encodeURIComponent(file);
 
   const figure = document.createElement("figure");
   figure.className = "figure-card";
@@ -473,30 +508,23 @@ imageFiles.forEach((file, index) => {
 
   const img = document.createElement("img");
   img.src = path;
-  img.alt = "Original project figure " + (index + 1);
+  img.alt = "Original project image " + (index + 1);
   img.loading = "lazy";
 
   img.onerror = function() {
-    figure.classList.add("missing");
-    this.style.display = "none";
-    link.removeAttribute("href");
+    figure.remove();
   };
 
   link.appendChild(img);
 
   const caption = document.createElement("figcaption");
-  caption.textContent = "Original Project Figure " + (index + 1);
-
-  const warning = document.createElement("span");
-  warning.className = "missing-note";
-  warning.textContent =
-    "Image not found. Check the filename and project-images folder.";
+  caption.textContent = "Project Image " + (index + 1);
 
   figure.appendChild(link);
   figure.appendChild(caption);
-  figure.appendChild(warning);
 
   gallery.appendChild(figure);
+
 });
 
 </script>
