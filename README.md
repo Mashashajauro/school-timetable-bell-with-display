@@ -1,7 +1,8 @@
 # DESIGN AND CONSTRUCTION OF SCHOOL TIMETABLE BELL WITH DISPLAY
 
-**Project Authors:**  
-Habila Solomon Jauro 
+**Project Authors:**
+Habila Solomon Jauro
+
 **Institution:** Abubakar Tafawa Balewa University, Bauchi, Nigeria
 
 **Department:** Electrical and Electronics Engineering
@@ -67,12 +68,12 @@ The report includes the transmitter and receiver block diagrams, power supply de
 
 The following measurements were recorded during testing:
 
-| Test | Recorded result |
-|---|---|
-| DC voltage without load | 5.08 V |
-| DC voltage under load | 5.02 V |
-| Wireless communication distance | 21 metres |
-| RTC time difference | Approximately 2 minutes |
+| Test                            | Recorded result         |
+| ------------------------------- | ----------------------- |
+| DC voltage without load         | 5.08 V                  |
+| DC voltage under load           | 5.02 V                  |
+| Wireless communication distance | 21 metres               |
+| RTC time difference             | Approximately 2 minutes |
 
 The measured wireless distance was below the designed 100-metre range. The report also discusses the RTC time difference and the limitations encountered during implementation.
 
@@ -96,10 +97,10 @@ The transmitter and receiver programs are documented in Appendix C of the origin
 
 ## 10. Authors
 
-**Habila Solomon Jauro**  
+**Habila Solomon Jauro**
 **Abdulrahman Aliyu**
 
-Electrical and Electronics Engineering  
+Electrical and Electronics Engineering
 Abubakar Tafawa Balewa University, Bauchi, Nigeria.
 
 **Project completed: October 2025.**
